@@ -95,3 +95,26 @@ It provides different dashboards tailored for specific environments like:
 ---
 
 ## 📁 Project Structure
+/components
+├── AdminDashboard.jsx
+├── HomeDashboard.jsx
+├── ITOfficeDashboard.jsx
+├── ManufacturingDashboard.jsx
+├── EnergyChart.jsx
+├── AlertTable.jsx
+├── DeviceToggle.jsx
+├── LoginForm.jsx
+├── ConsultationForm.jsx
+├── Sidebar.jsx
+├── Header.jsx
+
+---
+
+## ▶️ Running the Project
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm start

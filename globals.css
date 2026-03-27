@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-forest: #1C3D2E;
+    --color-moss: #4A7C59;
+    --color-cream: #F5F0E8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    font-family: "DM Sans", sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "DM Serif Display", serif;
+  }
+}
+
+@layer utilities {
+  .bg-cream { background-color: #F5F0E8; }
+  .bg-forest { background-color: #1C3D2E; }
+  .bg-moss  { background-color: #4A7C59; }
+
+  .text-cream { color: #F5F0E8; }
+  .text-forest { color: #1C3D2E; }
+  .text-moss  { color: #4A7C59; }
+
+  .border-forest { border-color: #1C3D2E; }
+  .border-moss   { border-color: #4A7C59; }
+
+  .font-serif { font-family: "DM Serif Display", serif; }
+  .font-sans  { font-family: "DM Sans", sans-serif; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center font-semibold rounded-xl bg-forest text-cream hover:bg-forest/90 active:scale-[0.98] transition-all duration-200 shadow-sm;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center font-semibold rounded-xl border-2 border-forest text-forest hover:bg-forest hover:text-cream active:scale-[0.98] transition-all duration-200;
+  }
+}
